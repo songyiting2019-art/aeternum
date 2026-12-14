@@ -1,0 +1,16 @@
+{
+  "name": "aeternum",
+  "private": true,
+  "author": "syt",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=2 \"tools/check-aeternum-*.mjs\"",
+    "start": "node tools/serve.mjs",
+    "build": "node tools/build.cjs",
+    "check:platform": "node tools/aeternum-platform.mjs check",
+    "export:platform": "node tools/aeternum-platform.mjs export"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

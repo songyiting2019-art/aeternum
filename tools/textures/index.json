@@ -1,0 +1,102 @@
+{
+  "burl-arm": {
+    "source": "fa5bc9577f6160a94084e6a9bbc1c786821c71adec27614ef0424aa38cf0cca7",
+    "file": "burl-arm.avif"
+  },
+  "burl-diff": {
+    "source": "c697a666fb51a5ab42b88aec21795d7d1bfc7aa92acf1fd8035fb38cc8d396be",
+    "file": "burl-diff.avif"
+  },
+  "burl-nor": {
+    "source": "d89ba4f022031bbc2c1ffb7699d9325dffb11f8b297a18700061008d5bc38595",
+    "file": "burl-nor.avif"
+  },
+  "cliff-diff": {
+    "source": "2cccc7145fbb6e2d53a040b469901e48c239058d17d4f5efb125649ad75e7fda",
+    "file": "cliff-diff.avif"
+  },
+  "cliff-nor": {
+    "source": "3146e8f8ed480ad16aeb5970d26105581a48ba95e411d135b11799c608c66a26",
+    "file": "cliff-nor.avif"
+  },
+  "cobbles-arm": {
+    "source": "3e5a0ee3e79a40bbc51874abd0aafd800d10738a2fb934e2e8369feb3c227ab5",
+    "file": "cobbles-arm.avif"
+  },
+  "cobbles-diff": {
+    "source": "37bca98484d30ddc6790bc349b81743d795096469a80ab588cec7ecd9f35861f",
+    "file": "cobbles-diff.avif"
+  },
+  "cobbles-nor": {
+    "source": "e18e89e86dacc0212b4f865618020925d3851b4465dc28765e927b6213df84ce",
+    "file": "cobbles-nor.avif"
+  },
+  "eaves": {
+    "source": "d6e686584208f0cd2f2fd397330b07269ff43c22b87c295be5e0289590751d55",
+    "file": "eaves.avif"
+  },
+  "grass-diff": {
+    "source": "0adecc504784067a663053d5a9c9b6c8379d4c366130ff9d0175c2b03e8c7891",
+    "file": "grass-diff.avif"
+  },
+  "grass-nor": {
+    "source": "316f375dcc293dc69e574529c8c9753ee5e17329cb73ec8e8c27f52ec7894f53",
+    "file": "grass-nor.avif"
+  },
+  "lanes": {
+    "source": "f202047c2d20ec12c2a0fca41d68669e509f22682f6af4009d85a569d0379542",
+    "file": "lanes.avif"
+  },
+  "lime-diff": {
+    "source": "41a546fcacb451da7bee37345e574faa6aba777fd3b479501085ac32ed9b6773",
+    "file": "lime-diff.avif"
+  },
+  "lime-nor": {
+    "source": "027fa57666c7c0016ee46124e536fa9c14e5c6254b84f70b08e36f403aa81bf2",
+    "file": "lime-nor.avif"
+  },
+  "masonry-arm": {
+    "source": "da15182f211625c714f4782ec0cf9da24c5967e643f9833116296a177ae9feb3",
+    "file": "masonry-arm.avif"
+  },
+  "masonry-diff": {
+    "source": "22409277bc3a02f459b6e6fa645ac30590aee9d0320e809d981b8f6c1eaa3ee1",
+    "file": "masonry-diff.avif"
+  },
+  "masonry-nor": {
+    "source": "3914b7671a05e2c036f07a7f8fd0e8728a77dc2ef73fa3f2387f13a95d24ce13",
+    "file": "masonry-nor.avif"
+  },
+  "return-land": {
+    "source": "349c4d92968218bf3e7c07394d5f15a348cc85cf255681f1cf33eddbeed9a7d1",
+    "file": "return-land.avif"
+  },
+  "return-walls": {
+    "source": "12ff5834c8fb7e7a6ae9040bf2e0e036bff87b6d452e054194bd3c13db3cb5d0",
+    "file": "return-walls.avif"
+  },
+  "slate-arm": {
+    "source": "ebc39eda260bbce3f1d4dc65b55f40ffca742322f19a5d008d1ca4f5e18bbf64",
+    "file": "slate-arm.avif"
+  },
+  "slate-diff": {
+    "source": "435320b0546091845fefb9a0684d771265dbf3645cca29ba188e5918adb4ae6d",
+    "file": "slate-diff.avif"
+  },
+  "slate-nor": {
+    "source": "6b0a3c5230245b6a8c37decde4ba63128d2607348a6f52d3986188ad4b9cd2f9",
+    "file": "slate-nor.avif"
+  },
+  "walnut-arm": {
+    "source": "5f0e5d8533f04dd8493ebd90a5ddff9a9d1c90a21b9fc864ff3d56e750a880a6",
+    "file": "walnut-arm.avif"
+  },
+  "walnut-diff": {
+    "source": "c6f778051e11681e2ea61aacd2c223dcc3c549bada1e86d11f4b39136cfc79c7",
+    "file": "walnut-diff.avif"
+  },
+  "walnut-nor": {
+    "source": "259f6e467e2cafa42a9ba83fe1756019bdb33609627e6c7c3004a4c5b23015a1",
+    "file": "walnut-nor.avif"
+  }
+}

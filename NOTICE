@@ -1,0 +1,25 @@
+Aeternum · 永恒之境
+Project code and generated scene data © 2026 syt. See LICENSE.
+
+Third-party components retain their own licenses.
+
+Three.js r170  |  vendor/three.module.min.js
+Copyright © 2010-2024 three.js authors. MIT, see vendor/three.LICENSE.txt.
+https://github.com/mrdoob/three.js/tree/r170
+
+Poly Haven textures  |  finish/<prefix>-{diff,nor,arm}.webp
+CC0 1.0  https://polyhaven.com/license
+The maps have been resized and converted to WebP.
+The following prefixes identify their sources.
+
+walnut  https://polyhaven.com/a/european_walnut_veneer_04
+burl  https://polyhaven.com/a/natural_walnut_veneer
+cobbles  https://polyhaven.com/a/cobblestone_floor_08
+masonry  https://polyhaven.com/a/stone_wall_05
+slate  https://polyhaven.com/a/roof_slates_02
+lime  https://polyhaven.com/a/plaster_grey_04
+cliff  https://polyhaven.com/a/rock_face_03
+grass  https://polyhaven.com/a/aerial_grass_rock
+
+The other five maps in finish/ (eaves, lanes, margins, return-land,
+return-walls) store lighting baked from the town's geometry.

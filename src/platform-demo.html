@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>水晶球平台 · 最小场景</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html,body{margin:0;height:100%;background:#07121e;overflow:hidden;font:14px/1.4 system-ui,sans-serif}
+    canvas{display:block;width:100%;height:100%;touch-action:none}
+    nav{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:10px}
+    button{padding:9px 16px;border:1px solid #ffffff40;border-radius:20px;background:#0b1c2acc;color:#f3ede2;cursor:pointer}
+  </style>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <nav>
+    <button id="time">白昼</button>
+    <button id="weather">晴朗</button>
+    <button id="inside">进入球内</button>
+  </nav>
+  <script type="module" src="./platform-demo.js"></script>
+</body>
+</html>

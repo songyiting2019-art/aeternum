@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.cache/
+output/
+__pycache__/
+.env
+.env.*
+dist/
+.wrangler/
+.dev.vars*
+*.mp4
+*.mov
+*.zip
