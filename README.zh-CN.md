@@ -23,9 +23,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-e8d5b7?style=flat-square&labelColor=0d1b2a" alt="MIT License"></a>
 </p>
 
-<a href="https://aeternum-world.pages.dev/">
-  <img src="./docs/media/globe-desk.webp" alt="永恒之境 — 书桌玻璃球里的互动微缩山城" width="900" />
-</a>
+https://github.com/user-attachments/assets/ffd1b774-fe2c-484f-895e-1891dcc8ce00
 
 <sub>作者 <strong>syt</strong> · 原生 JavaScript · WebGL 2 · Three.js · 运行零依赖</sub>
 
@@ -84,7 +82,7 @@
 | 实际网络传输（gzip） | **约 1.35 MiB**（`1.42 MB`） | — |
 | 全部材质与烘焙光照贴图 | **约 888 KiB**（AVIF / WebP） | WebP 源贴图（`finish/`） |
 | 外部 3D 模型文件 | **0** | **0** |
-| 可进入建筑与空间 | **37 栋街屋 · 73 个楼层 · 80 段楼梯** | 一致 |
+| 室内空间与楼层通行 | **37 栋街屋 · 73 个楼层 · 80 条上下楼测试路径** | 一致 |
 | 自动化校验测试 | **16 项零依赖测试**（`npm test`） | 一致 |
 
 ---

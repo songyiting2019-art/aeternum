@@ -23,9 +23,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-e8d5b7?style=flat-square&labelColor=0d1b2a" alt="MIT License"></a>
 </p>
 
-<a href="https://aeternum-world.pages.dev/">
-  <img src="./docs/media/globe-desk.webp" alt="Aeternum — an interactive miniature alpine town inside a snow globe on a candlelit desk" width="900" />
-</a>
+https://github.com/user-attachments/assets/ffd1b774-fe2c-484f-895e-1891dcc8ce00
 
 <sub>Built by <strong>syt</strong> · Vanilla JavaScript · WebGL 2 · Three.js · Zero runtime dependencies</sub>
 
@@ -84,7 +82,7 @@ Every mountain ridge, house, spiral staircase, brass gear, carriage, and window 
 | Network transfer (gzip) | **~1.35 MiB** (`1.42 MB`) | — |
 | Surface & baked light textures | **~888 KiB** (AVIF / WebP) | WebP authoring maps (`finish/`) |
 | External 3D model files | **0** | **0** |
-| Enterable buildings / floors / stairs | **37 buildings · 73 floors · 80 stairs** | Same |
+| Interiors and stair routes | **37 buildings · 73 floors · 80 tested stair routes** | Same |
 | Automated verification suites | **16 zero-dependency test files** (`npm test`) | Same |
 
 ---
