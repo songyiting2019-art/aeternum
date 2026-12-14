@@ -70,9 +70,17 @@ const windows=`
   vec3 room=textureLod(townProbe,r,1.35).rgb;
   outgoingLight=mix(behind,room,.14+.52*frostEdge)*(.41+.59*border);
 `;
+// With MSAA a thin leaf can cover a sample but miss the pixel centre.
+// Extrapolated colour or facing then produces HDR spikes that spread
+// through the focus blur. Keep UV derivatives at the pixel centre.
+function foliageSamples(source,chunk){
+  return source.replace('varying vec3 world,upward;', 'centroid varying vec3 world,upward;')
+    .replace('#include <'+chunk+'>',T.ShaderChunk[chunk].replaceAll('varying ', 'centroid varying '));
+}
 // The same gust reaches the bough, its leaves, and the flowers below.
 function wind(source,spray){
-  const weight=spray?'(.43+.57*uv.y)':'smoothstep(.046,.696,abs(position.y))';
+  // Willow strands repeat their texture down the stem, past V = 0.
+  const weight=spray?'(.43+.57*clamp(uv.y,0.,1.))':'smoothstep(.046,.696,abs(position.y))';
   return 'uniform float windTime,rain;\n'+source.replace('#include <project_vertex>',`
     float phase=dot(world.xz,vec2(.346,.178))-windTime*1.512;
     float sweep=sin(phase)+.327*sin(phase*1.743+world.y*1.257-windTime*.47);
@@ -128,8 +136,11 @@ function physical(name,tex,shared,exposed=false,opts={}){
         world=(modelMatrix*vec4(transformed,1.)).xyz;
       #endif`);
     if(name==='plaster')s.vertexShader=readExposure(s.vertexShader);
-    if(name==='leaf'||name==='spray')s.vertexShader=wind(s.vertexShader,name==='spray');
     let fragment=library+lightField(positions())+'\nvarying vec2 faceUV;\n'+s.fragmentShader;
+    if(name==='leaf'||name==='spray'){
+      s.vertexShader=wind(foliageSamples(s.vertexShader,'color_pars_vertex'),name==='spray');
+      fragment=foliageSamples(fragment,'color_pars_fragment');
+    }
     if(name==='weave')fragment=embroider(fragment);
     else if(tex?.map&&name!=='spray')fragment=fragment.replace('#include <map_fragment>',`
       vec3 sampleColor=texture2D(map,vMapUv).rgb;
